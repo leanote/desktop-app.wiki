@@ -9,7 +9,7 @@ English:
 
 中文:
 
-* [用Electron运行Leanote桌面](https://github.com/leanote/desktop-app/issues/113)
-* [如何调试](https://github.com/leanote/desktop-app/issues/106)
+* [用Electron运行Leanote桌面端](https://github.com/leanote/desktop-app/issues/113)
+* [如何调试Leanote桌面端](https://github.com/leanote/desktop-app/issues/106)
 * [如何开发主题](https://github.com/leanote/desktop-app/issues/109)
 * [如何开发插件](https://github.com/leanote/desktop-app/issues/110)
