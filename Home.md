@@ -4,8 +4,8 @@ English:
 
 * [How to run Leanote Desktop with Electron](https://github.com/leanote/desktop-app/issues/112)
 * [How to debug Leanote Desktop](https://github.com/leanote/desktop-app/issues/107)
-* [How to write plugin for Leanote Desktop](https://github.com/leanote/desktop-app/issues/111)
-* [How to write theme for Leanote Desktop](https://github.com/leanote/desktop-app/issues/108)
+* [How to develop theme for Leanote Desktop](https://github.com/leanote/desktop-app/issues/108)
+* [How to develop plugin for Leanote Desktop](https://github.com/leanote/desktop-app/issues/111)
 
 中文:
 
